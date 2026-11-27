@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "./globals.css";
+import AppProviders from "@/Providers/AppProviders";
+const inter = Inter({ 
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"], 
+  variable: "--font-inter",
+});
+
+export const metadata: Metadata = {
+  title: "Json Server Auth",
+  description: "Users Management Dashboard",
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+  return (
+    <html
+      lang="en"
+      className={`${inter.className} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col">
+        <AppProviders>{children}</AppProviders>
+      </body>
+    </html>
+  );
+}

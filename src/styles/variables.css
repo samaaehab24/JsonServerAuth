@@ -1,0 +1,89 @@
+@layer theme {
+  /* light Variant */
+  :root {
+    /* Brand Colors */
+    --color-primary: #4c2abc;
+    --color-primary-200: #6c49ce;
+    --color-primary-400: #603ec9;
+    --color-secondary: #078639;
+    --color-secondary-200: #e2f7e8;
+    --color-primary-alts:#0d1ad0;
+    --color-primary-alts-200:#eae8fe;
+    --color-danger:#d20004;
+    --color-danger-200:#fee1e1;
+    --color-purple-200:#e9ddfc;
+    --color-purple:#5318e4;
+
+    /* UI Backgrounds */
+    --color-bg: #f9f9fb;
+    --color-bg-alts: #ffffff;
+    --color-bg-purple:#382d80;
+
+    /* Text Colors */
+    --color-text: #050620;
+    --color-text-navey:#444b67;
+    --color-text-alt: #5e5d80;
+    --color-text-alt-200:#f5f4fc;
+    --color-text-main: #321baf;
+    --color-text-disabled: #80828d;
+    --color-text-white: #ffffff;
+    --color-text-black:#000000;
+
+    /* Borders */
+    --border-width-sm: 2px;
+    --border-width-md: 2px;
+    --border-color: #321baf;
+    --border-color-muted: var(--color-text-alt-200);
+    --border-color-focus: var(--color-primary-600);
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12;
+    --radius-xl: 16px;
+    --radius-2xl: 20px;
+    --radius-3xl: 24px;
+    --radius-4xl: 28px;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(233, 227, 227, 0.31);
+    --shadow-md: 0 4px 6px rgba(175, 169, 169, 0.699);
+    --shadow-lg: 0 10px 20px rgba(188, 179, 179, 0.84);
+
+    /* Typography */
+    --font-sans: "Inter", sans-serif;
+    --font-heading: "Poppins", sans-serif;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.5rem;
+    --font-regular: 400;
+    --font-bold: 700;
+
+    /* Line Heights */
+    --leading-tight: 1.2;
+    --leading-normal: 1.5;
+    --leading-relaxed: 1.75;
+
+    /* Spacing */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 20px;
+    --space-xl: 24px;
+    --space-2xl: 28px;
+    --space-3xl: 32px;
+    --space-4xl: 36px;
+
+    /* Motion */
+    --motion-fast: 150ms;
+    --motion-normal: 300ms;
+    --ease-out: ease-out;
+  }
+
+  /* Dark Variant */
+  :root.dark {
+    --color-bg: #3a3a46;
+    --color-bg-alts: #353030;
+  }
+}
